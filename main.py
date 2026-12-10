@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    'Add a "streak forge": seven daily check-ins mint one badge, and each '
-    "extra consecutive day adds a rarer visual trait, so checking in daily "
-    "visibly builds a scarcer collectible."
+    "Add a monthly stamp card to each profile: every daily check-in earns "
+    "a stamp, five stamps unlock that month's badge to mint, and filling "
+    "the whole card upgrades it with a rarer trait."
 )
 
 
